@@ -564,6 +564,13 @@ footer { background: var(--navy); }
   .hero-burst, .hero-glint, .hero-spark { animation: none; }
   .hero-glint, .hero-spark { display: none; }
 }
+
+/* ── DE-SLOP (Dec 2026): no fades, no numbers, no dots ── */
+body { opacity: 1; transition: none; }
+.reveal { opacity: 1; transform: none; transition: none; }
+.svc-row { grid-template-columns: 1fr !important; }
+.marquee-track { gap: 44px; }
+.hero h1 { max-width: 18ch; }
 </style>
 </head>
 <body>
@@ -597,22 +604,17 @@ footer { background: var(--navy); }
 <section class="hero" aria-label="Hero">
   <div class="hero-art" aria-hidden="true">
     <div class="hero-burst"></div>
-    <div class="hero-sun"></div>
     <div class="hero-glass"></div>
     <div class="hero-glint"></div>
-    <svg class="hero-spark s1" viewBox="0 0 24 24"><path d="M12 0C12.6 7.4 16.6 11.4 24 12C16.6 12.6 12.6 16.6 12 24C11.4 16.6 7.4 12.6 0 12C7.4 11.4 11.4 7.4 12 0Z"/></svg>
-    <svg class="hero-spark s2" viewBox="0 0 24 24"><path d="M12 0C12.6 7.4 16.6 11.4 24 12C16.6 12.6 12.6 16.6 12 24C11.4 16.6 7.4 12.6 0 12C7.4 11.4 11.4 7.4 12 0Z"/></svg>
-    <svg class="hero-spark s3" viewBox="0 0 24 24"><path d="M12 0C12.6 7.4 16.6 11.4 24 12C16.6 12.6 12.6 16.6 12 24C11.4 16.6 7.4 12.6 0 12C7.4 11.4 11.4 7.4 12 0Z"/></svg>
   </div>
   <div class="hero-inner">
-    <p class="hero-eyebrow reveal">Elko, NV · Utah County &amp; Park City, UT · Insured</p>
-    <h1 class="reveal" style="transition-delay:.12s">Nevada &amp; Utah's <em>window</em> Washing Company.</h1>
-    <p class="hero-sub reveal" style="transition-delay:.24s">Crystal-clear windows for your home or business. Three simple packages, backed by a 2-day rain guarantee. Now booking in Elko and Utah.</p>
+    <h1 class="reveal" style="transition-delay:.12s">Window cleaning in Elko, Utah County &amp; Park City.</h1>
+    <p class="hero-sub reveal" style="transition-delay:.24s">Owner-run and insured. Three flat-price packages, and The Works comes with a 2-day rain guarantee.</p>
     <div class="hero-actions reveal" style="transition-delay:.36s">
       <a href="#pricing" class="btn btn-sand" style="font-size:18px;padding:20px 48px">See Packages &amp; Book</a>
       <a href="tel:+17754606004" class="btn btn-ghost">Call: (775) 460-6004</a>
     </div>
-    <p class="hero-proof reveal" style="transition-delay:.48s">★★★★★ &nbsp; 11 Five-Star Reviews on Google &nbsp;·&nbsp; 40+ Clients Served</p>
+    <p class="hero-proof reveal" style="transition-delay:.48s">★★★★★ &nbsp; 11 five-star Google reviews. 40+ clients served.</p>
   </div>
 </section>
 
@@ -621,52 +623,39 @@ footer { background: var(--navy); }
 <div class="marquee-bar" aria-label="Trust indicators">
   <div class="marquee-track" aria-hidden="true">
     <div class="m-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>11 Five-Star Google Reviews</div>
-    <div class="m-dot"></div>
     <div class="m-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>40+ Happy Clients</div>
-    <div class="m-dot"></div>
     <div class="m-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>3 Simple Packages</div>
-    <div class="m-dot"></div>
     <div class="m-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Nevada &amp; Utah</div>
-    <div class="m-dot"></div>
     <div class="m-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>2-Day Rain Guarantee</div>
-    <div class="m-dot"></div>
     <div class="m-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Owner-Operated</div>
-    <div class="m-dot"></div>
     <!-- duplicate for seamless loop -->
     <div class="m-item"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>11 Five-Star Google Reviews</div>
-    <div class="m-dot"></div>
     <div class="m-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>40+ Happy Clients</div>
-    <div class="m-dot"></div>
     <div class="m-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>3 Simple Packages</div>
-    <div class="m-dot"></div>
     <div class="m-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Nevada &amp; Utah</div>
-    <div class="m-dot"></div>
     <div class="m-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>2-Day Rain Guarantee</div>
-    <div class="m-dot"></div>
     <div class="m-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Owner-Operated</div>
-    <div class="m-dot"></div>
   </div>
 </div>
 
 
 <!-- HOLIDAY BANNER -->
 <a href="#book" class="holiday-bar">
-  <strong>Holiday lights are booking now.</strong> Install dates are limited, so grab yours before they're gone &rarr;
+  <strong>Holiday lights are booking now.</strong> Install dates are limited, so grab yours before they're gone
 </a>
 
 <!-- SERVICES -->
 <section>
   <div class="wrap">
-    <div class="eyebrow reveal">Window Cleaning Services in Elko, NV &amp; Utah County, UT</div>
-    <h2 class="reveal" style="transition-delay:.06s">Every window.<br><em>Inside and out.</em></h2>
-    <p class="lead reveal" style="transition-delay:.12s">We handle the full picture — exterior, interior, and screens. One call, one team, one spotless result.</p>
+    <h2 class="reveal">What we clean</h2>
+    <p class="lead reveal" style="transition-delay:.12s">Glass inside and out, screens, gutters and holiday lights. You make one call and we take care of all of it.</p>
     <div class="svc-list">
-      <div class="svc-row reveal"><div class="svc-n">01</div><div><h3>Exterior Cleaning</h3><p>Streak-free results on every pane. We cut through hard water deposits, oxidation, and built-up grime with precision.</p></div></div>
-      <div class="svc-row reveal" style="transition-delay:.07s"><div class="svc-n">02</div><div><h3>Interior Cleaning</h3><p>We work carefully around your furniture, floors, and frames. Clean windows from the inside out.</p></div></div>
-      <div class="svc-row reveal" style="transition-delay:.14s"><div class="svc-n">03</div><div><h3>Screen Cleaning</h3><p>Screens hold more dirt than most people realize. We clean them so the light comes through clearly.</p></div></div>
-      <div class="svc-row reveal" style="transition-delay:.21s"><div class="svc-n">04</div><div><h3>Commercial Service</h3><p>Storefronts, offices, retail. Recurring schedules so your property always looks professional.</p></div></div>
-      <div class="svc-row reveal" style="transition-delay:.28s"><div class="svc-n">05</div><div><h3>Gutter Cleaning</h3><p>Clogged gutters cause leaks, ice dams, and rot. We clear them out and flush the downspouts so water goes where it should.</p></div></div>
-      <div class="svc-row reveal" style="transition-delay:.35s"><div class="svc-n">06</div><div><h3>Holiday &amp; Permanent Lighting</h3><p>Christmas lights hung, taken down, and stored, or permanent lights you control from your phone all year. No ladders for you.</p></div></div>
+      <div class="svc-row reveal"><div><h3>Exterior Cleaning</h3><p>Streak-free results on every pane. We cut through hard water deposits, oxidation, and built-up grime with precision.</p></div></div>
+      <div class="svc-row reveal" style="transition-delay:.07s"><div><h3>Interior Cleaning</h3><p>We work carefully around your furniture, floors, and frames. Clean windows from the inside out.</p></div></div>
+      <div class="svc-row reveal" style="transition-delay:.14s"><div><h3>Screen Cleaning</h3><p>Screens hold more dirt than most people realize. We clean them so the light comes through clearly.</p></div></div>
+      <div class="svc-row reveal" style="transition-delay:.21s"><div><h3>Commercial Service</h3><p>Storefronts, offices, retail. Recurring schedules so your property always looks professional.</p></div></div>
+      <div class="svc-row reveal" style="transition-delay:.28s"><div><h3>Gutter Cleaning</h3><p>Clogged gutters cause leaks, ice dams, and rot. We clear them out and flush the downspouts so water goes where it should.</p></div></div>
+      <div class="svc-row reveal" style="transition-delay:.35s"><div><h3>Holiday &amp; Permanent Lighting</h3><p>Christmas lights hung, taken down, and stored, or permanent lights you control from your phone all year. No ladders for you.</p></div></div>
     </div>
   </div>
 </section>
@@ -675,8 +664,7 @@ footer { background: var(--navy); }
 <!-- PRICING -->
 <section id="pricing" class="pricing-section">
   <div class="wrap">
-    <div class="eyebrow reveal">Our Packages</div>
-    <h2 class="reveal" style="transition-delay:.06s">Pick your clean.<br><em>Know exactly what you get.</em></h2>
+    <h2 class="reveal">Pick your package</h2>
     <p class="lead reveal" style="transition-delay:.12s">Three packages. No guessing what's included. Screens and RainAway glass protection come free with every one.</p>
     <div class="tier-grid">
       <div class="tier reveal">
@@ -721,20 +709,19 @@ footer { background: var(--navy); }
 <!-- SERVICE AREAS -->
 <section id="areas" class="areas-section">
   <div class="wrap">
-    <div class="eyebrow reveal">Where We Work</div>
-    <h2 class="reveal" style="transition-delay:.06s">Two states.<br><em>One standard.</em></h2>
+    <h2 class="reveal">Where we work</h2>
     <div class="area-grid">
       <div class="area reveal">
         <div class="area-state">Nevada</div>
         <h3>Elko &amp; Northern Nevada</h3>
         <p>Where we started. Recurring clients across Elko, Spring Creek, Carlin, and Battle Mountain. Hard water is our specialty.</p>
-        <a href="/elko/" class="area-link">Elko window cleaning &rarr;</a>
+        <a href="/elko/" class="area-link">Elko window cleaning</a>
       </div>
       <div class="area reveal" style="transition-delay:.08s">
-        <div class="area-state">Utah · Now Booking</div>
+        <div class="area-state">Utah, now booking</div>
         <h3>Utah County &amp; Park City</h3>
         <p>Provo, Orem, Lehi, Saratoga Springs, Highland, Alpine, Cedar Hills, Mapleton, and Park City. Same owner, same packages, same guarantee.</p>
-        <a href="/provo/" class="area-link">Provo window cleaning &rarr;</a>
+        <a href="/provo/" class="area-link">Provo window cleaning</a>
       </div>
     </div>
   </div>
@@ -743,14 +730,13 @@ footer { background: var(--navy); }
 <!-- WHY SAUCE -->
 <section class="why-section">
   <div class="wrap">
-    <div class="eyebrow reveal">Why SAUCE</div>
-    <h2 class="reveal" style="transition-delay:.06s">Not a franchise.<br><em>Not a crew you've never met.</em></h2>
-    <p class="lead reveal" style="transition-delay:.12s">Most window companies send whoever is available. We don't work like that.</p>
+    <h2 class="reveal">You talk to the owner</h2>
+    <p class="lead reveal" style="transition-delay:.12s">Most window companies send whoever is available. SAUCE is owner-run, and the owner still answers the phone.</p>
     <div class="why-grid">
-      <div class="why-item reveal"><div class="why-n">01</div><h3>The Owner Answers</h3><p>When you call SAUCE, you talk to Caden, the owner. Not a call center. Every job is done by Caden or a SAUCE tech he trained, held to the same standard.</p></div>
-      <div class="why-item reveal" style="transition-delay:.08s"><div class="why-n">02</div><h3>Your Schedule, Not Ours</h3><p>Early morning, after work, weekends — we work around you. You shouldn't have to rearrange your life for window cleaning.</p></div>
-      <div class="why-item reveal" style="transition-delay:.16s"><div class="why-n">03</div><h3>Started in Elko. Now in Utah.</h3><p>We built this company one Elko home at a time. Now we bring the same work to Utah County and Park City. Still not a franchise, still the same owner.</p></div>
-      <div class="why-item reveal" style="transition-delay:.24s"><div class="why-n">04</div><h3>Straight Answers, Fast</h3><p>You get a flat price, a real time, and a real person. We get back to you within one business day.</p></div>
+      <div class="why-item reveal"><h3>The Owner Answers</h3><p>When you call SAUCE, you talk to Caden, the owner. Not a call center. Every job is done by Caden or a SAUCE tech he trained, held to the same standard.</p></div>
+      <div class="why-item reveal" style="transition-delay:.08s"><h3>Your Schedule, Not Ours</h3><p>Early mornings, after work or weekends. We work around you. You shouldn't have to rearrange your life for window cleaning.</p></div>
+      <div class="why-item reveal" style="transition-delay:.16s"><h3>Started in Elko. Now in Utah.</h3><p>We built this company one Elko home at a time. Now we bring the same work to Utah County and Park City. Still not a franchise, still the same owner.</p></div>
+      <div class="why-item reveal" style="transition-delay:.24s"><h3>Straight Answers, Fast</h3><p>You get a flat price, a set time and a person who picks up. We get back to you within one business day.</p></div>
     </div>
   </div>
 </section>
@@ -758,9 +744,7 @@ footer { background: var(--navy); }
 <!-- HOW IT WORKS -->
 <section>
   <div class="wrap">
-    <div class="eyebrow reveal">The Process</div>
-    <h2 class="reveal" style="transition-delay:.06s">Three steps to<br><em>spotless windows.</em></h2>
-    <p class="lead reveal" style="transition-delay:.12s">We made it as simple as it should be. Here's exactly what happens when you reach out.</p>
+    <h2 class="reveal">How booking works</h2>
     <div class="steps">
       <div class="step reveal" style="transition-delay:.10s">
         <div class="step-num" aria-hidden="true">1</div>
@@ -783,7 +767,6 @@ footer { background: var(--navy); }
 <!-- STATS -->
 <section class="stats-section">
   <div class="wrap">
-    <div class="eyebrow reveal">By the Numbers</div>
     <div class="stats-grid">
       <div class="stat-item reveal">
         <div class="stat-num"><span class="count" data-target="40" data-suffix="+">0+</span></div>
@@ -794,8 +777,8 @@ footer { background: var(--navy); }
         <div class="stat-label">Five-Star Google Reviews</div>
       </div>
       <div class="stat-item reveal" style="transition-delay:.20s">
-        <div class="stat-num"><span class="count" data-target="100" data-suffix="%">0%</span></div>
-        <div class="stat-label">Satisfaction Guaranteed</div>
+        <div class="stat-num"><span class="count" data-target="2" data-suffix="-day">0-day</span></div>
+        <div class="stat-label">Rain Guarantee on The Works</div>
       </div>
     </div>
   </div>
@@ -804,89 +787,88 @@ footer { background: var(--navy); }
 <!-- TESTIMONIALS -->
 <section class="testimonials-section">
   <div class="wrap">
-    <div class="eyebrow reveal">What Customers Are Saying</div>
-    <h2 class="reveal" style="transition-delay:.06s">11 five-star <em>reviews</em><br>and counting.</h2>
+    <h2 class="reveal">11 five-star reviews on Google</h2>
     <div class="quote-list">
       <div class="q-item reveal">
         <div class="q-mark" aria-hidden="true">"</div>
         <div class="q-stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
         <p class="q-text">"Window look great. The next morning when the sun was coming up the house was brighter. Even like if you get a car washed it rains and it did the next day but the windows are still clean and clear. I was even given a nice gift when he was done. I am very pleased."</p>
-        <div class="q-by">— Joyce Kayo</div>
-        <div class="q-src">Google Review · Elko, NV</div>
+        <div class="q-by">Joyce Kayo</div>
+        <div class="q-src">Google review, Elko NV</div>
       </div>
       <div class="q-item reveal" style="transition-delay:.06s">
         <div class="q-mark" aria-hidden="true">"</div>
         <div class="q-stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
         <p class="q-text">"I highly recommend Wallace Window Cleaning. This young man and his partner Anne were very professional, punctual, as well as personable and clearly took pride in their work. They cleaned the exterior windows on our home today, including windows that are up to 30’ off ground and did an outstanding job. The windows are sparkling clean! They were very safe and efficient. It is so refreshing to see such strong work ethics and dedication to quality. If you are looking for a reliable person to clean your home or business windows, do not hesitate to hire Wallace Window Cleaning!"</p>
-        <div class="q-by">— Jan Van Asche</div>
-        <div class="q-src">Google Review · Elko, NV</div>
+        <div class="q-by">Jan Van Asche</div>
+        <div class="q-src">Google review, Elko NV</div>
       </div>
       <div class="q-item reveal" style="transition-delay:.12s">
         <div class="q-mark" aria-hidden="true">"</div>
         <div class="q-stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
         <p class="q-text">"Wallace window cleaning did an outstanding job! They were easy to schedule with, arrived on time, and left our windows crystal clear. If you're looking for reliable window cleaners who take pride in their work, I definitely recommend them!"</p>
-        <div class="q-by">— Chelsea Williams</div>
-        <div class="q-src">Google Review · Elko, NV</div>
+        <div class="q-by">Chelsea Williams</div>
+        <div class="q-src">Google review, Elko NV</div>
       </div>
       <div class="q-item reveal" style="transition-delay:.18s">
         <div class="q-mark" aria-hidden="true">"</div>
         <div class="q-stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
         <p class="q-text">"I just had Wallace window washing come and do my windows. They did an absolutely wonderful job, they were so polite. I 100% recommend having them service you windows!!"</p>
-        <div class="q-by">— Carin Simmons</div>
-        <div class="q-src">Google Review · Elko, NV</div>
+        <div class="q-by">Carin Simmons</div>
+        <div class="q-src">Google review, Elko NV</div>
       </div>
       <div class="q-item reveal">
         <div class="q-mark" aria-hidden="true">"</div>
         <div class="q-stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
         <p class="q-text">"I'm so happy to see out my windows again and I didn't have to lift a finger! These two were very professional, reliable and did an amazing job!"</p>
-        <div class="q-by">— Sarah Turpin</div>
-        <div class="q-src">Google Review · Local Guide, Elko, NV</div>
+        <div class="q-by">Sarah Turpin</div>
+        <div class="q-src">Google review, Elko NV</div>
       </div>
       <div class="q-item reveal" style="transition-delay:.06s">
         <div class="q-mark" aria-hidden="true">"</div>
         <div class="q-stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
         <p class="q-text">"I’ve been putting off cleaning my windows for years and scheduling was so easy. Now I have sparkling clean windows thanks to Wallace window washing. 😊 I have windows that are high that I’ve been afraid to do myself and they had all the tools to do them all. Thank you Anne and Caden!"</p>
-        <div class="q-by">— Morgan Winger</div>
-        <div class="q-src">Google Review · Elko, NV</div>
+        <div class="q-by">Morgan Winger</div>
+        <div class="q-src">Google review, Elko NV</div>
       </div>
       <div class="q-item reveal" style="transition-delay:.12s">
         <div class="q-mark" aria-hidden="true">"</div>
         <div class="q-stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
         <p class="q-text">"They did a great job cleaning our windows. They were fun and willing to do any windows we wanted — even while dodging wasps! The price was more than fair and we would definitely use them again!"</p>
-        <div class="q-by">— Laurie Sandall</div>
-        <div class="q-src">Google Review · Elko, NV</div>
+        <div class="q-by">Laurie Sandall</div>
+        <div class="q-src">Google review, Elko NV</div>
       </div>
       <div class="q-item reveal" style="transition-delay:.18s">
         <div class="q-mark" aria-hidden="true">"</div>
         <div class="q-stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
         <p class="q-text">"Our windows are SO clean!! Nothing like getting the rain-dirt off my windows after last week! Thank you!!"</p>
-        <div class="q-by">— Courtney Wallace</div>
-        <div class="q-src">Google Review · Local Guide, Elko, NV</div>
+        <div class="q-by">Courtney Wallace</div>
+        <div class="q-src">Google review, Elko NV</div>
       </div>
       <div class="q-item reveal">
         <div class="q-mark" aria-hidden="true">"</div>
         <div class="q-stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
         <p class="q-text">"I LOVE my sparkling clean windows!"</p>
-        <div class="q-by">— Treena Parker</div>
-        <div class="q-src">Google Review · Elko, NV</div>
+        <div class="q-by">Treena Parker</div>
+        <div class="q-src">Google review, Elko NV</div>
       </div>
       <div class="q-item reveal" style="transition-delay:.06s">
         <div class="q-mark" aria-hidden="true">"</div>
         <div class="q-stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
         <p class="q-text">"Did a very nice job, even showed up the next day because of something that I had missed having them do. Very happy with them!!"</p>
-        <div class="q-by">— Kenneth Richardson</div>
-        <div class="q-src">Google Review · Elko, NV</div>
+        <div class="q-by">Kenneth Richardson</div>
+        <div class="q-src">Google review, Elko NV</div>
       </div>
       <div class="q-item reveal" style="transition-delay:.12s">
         <div class="q-mark" aria-hidden="true">"</div>
         <div class="q-stars" aria-label="5 stars"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
         <p class="q-text">"Caden and Anne did an amazing job! Our store windows get pretty dirty because we're on a main road. They are beautiful now! Loved how friendly and fast they were."</p>
-        <div class="q-by">— Boyd's Mercantile LLC</div>
-        <div class="q-src">Google Review · Commercial Client</div>
+        <div class="q-by">Boyd's Mercantile LLC</div>
+        <div class="q-src">Google review, commercial client</div>
       </div>
     </div>
     <div class="reviews-footer reveal">
-      <a href="https://g.page/r/CWcIIirJ8A5tEBM/review" target="_blank" rel="noopener noreferrer">Read All 11 Reviews on Google &rarr;</a>
+      <a href="https://g.page/r/CWcIIirJ8A5tEBM/review" target="_blank" rel="noopener noreferrer">Read All 11 Reviews on Google</a>
     </div>
   </div>
 </section>
@@ -896,16 +878,14 @@ footer { background: var(--navy); }
   <div class="wrap">
     <div class="comm-inner">
       <div>
-        <div class="eyebrow reveal">Commercial Clients</div>
-        <h2 class="reveal" style="transition-delay:.06s">Recurring service.<br><em>Zero effort</em> on your end.</h2>
-        <p class="lead reveal" style="transition-delay:.12s">Set up a recurring schedule and your property stays clean year-round — without you ever having to think about it again.</p>
+        <h2 class="reveal">Recurring service for businesses</h2>
+        <p class="lead reveal" style="transition-delay:.12s">Storefronts, offices and retail. Set a schedule once and your glass stays clean all year.</p>
         <a href="#book" class="btn btn-sand reveal" style="margin-top:36px;transition-delay:.18s">Set Up Commercial Service</a>
       </div>
       <div class="client-stack reveal" style="transition-delay:.22s">
-        <div class="client-card"><strong>Focus Eyecare</strong><span>Commercial · Recurring Client</span></div>
-        <div class="client-card"><strong>Boyd's Mercantile</strong><span>Commercial · Recurring Client</span></div>
-        <div class="client-next">Your business could be next &rarr;</div>
-      </div>
+        <div class="client-card"><strong>Focus Eyecare</strong><span>Recurring commercial client</span></div>
+        <div class="client-card"><strong>Boyd's Mercantile</strong><span>Recurring commercial client</span></div>
+          </div>
     </div>
   </div>
 </section>
@@ -913,8 +893,7 @@ footer { background: var(--navy); }
 <!-- FAQ -->
 <section id="faq">
   <div class="wrap">
-    <div class="eyebrow reveal">Window Cleaning FAQ</div>
-    <h2 class="reveal" style="transition-delay:.06s">Straight answers<br><em>before you book.</em></h2>
+    <h2 class="reveal">Questions before you book</h2>
     <div class="faq-list reveal" style="transition-delay:.12s">
       <details class="faq-item"><summary>How much does window washing cost?</summary><p>Your price depends on how many windows you have and which package you pick: The Classic, The Deluxe, or The Works. Send your address and we get back to you with a flat price within one business day.</p></details>
       <details class="faq-item"><summary>Does the price include inside and outside?</summary><p>Our packages cover the exterior. Interior cleaning is an add-on, and we spell it out on your price so there are no surprises. Screens and RainAway are always included free.</p></details>
@@ -932,8 +911,7 @@ footer { background: var(--navy); }
 <!-- ESTIMATE FORM -->
 <section class="form-section" id="book">
   <div class="wrap form-wrap">
-    <div class="eyebrow reveal">Book Your Clean</div>
-    <h2 class="reveal" style="transition-delay:.06s">Lock in your spot.<br><em>We'll confirm in one business day.</em></h2>
+    <h2 class="reveal">Book your clean</h2>
     <p class="lead reveal" style="transition-delay:.12s">Tell us your address and which package you want. We confirm your flat price and your date. Serving Elko, NV and Utah County &amp; Park City, UT.</p>
     <div class="gform-wrap reveal" style="transition-delay:.18s">
       <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScnQTMh5XRjy7QF2TenkeNjcHGUmCg5PDpolwby34aa4QK_uA/viewform?embedded=true" title="Book Your Window Cleaning">Loading…</iframe>
@@ -945,21 +923,19 @@ footer { background: var(--navy); }
 <!-- FINAL CTA -->
 <section class="cta-section">
   <div class="wrap">
-    <div class="eyebrow reveal">Ready to Get Started?</div>
-    <h2 class="reveal" style="transition-delay:.06s">Call us. We pick up.<br><em>That's the difference.</em></h2>
-    <p class="lead reveal" style="transition-delay:.12s">No phone trees. No waiting. You call, we answer, and we get your windows on the schedule.</p>
+    <h2 class="reveal">Call and the owner picks up</h2>
+    <p class="lead reveal" style="transition-delay:.12s">No phone tree and no call center. You call, Caden answers, and you get a date on the schedule.</p>
     <a href="tel:+17754606004" class="cta-phone reveal" style="transition-delay:.18s">(775) 460-6004</a>
-    <p class="cta-or reveal" style="transition-delay:.24s">— or —</p>
+    <p class="cta-or reveal">or</p>
     <a href="#book" class="btn btn-blue reveal" style="font-size:18px;padding:20px 48px;transition-delay:.30s">Book Online</a>
-    <span class="cta-sub reveal" style="transition-delay:.36s">3 simple packages · 2-day rain guarantee on The Works</span>
+    <span class="cta-sub reveal" style="transition-delay:.36s">3 flat-price packages. 2-day rain guarantee on The Works.</span>
   </div>
 </section>
 
 <!-- SOCIAL -->
 <section class="social-section" aria-label="Follow SAUCE Window Cleaning on Instagram">
   <div class="wrap">
-    <div class="eyebrow reveal">Follow Along</div>
-    <h2 class="reveal" style="transition-delay:.06s">See our <em>work.</em></h2>
+    <h2 class="reveal">See our work on Instagram</h2>
     <p class="reveal" style="transition-delay:.12s">Follow along on Instagram to see our latest jobs and get to know the people behind the squeegee.</p>
     <a class="social-btn reveal" style="transition-delay:.18s" href="https://www.instagram.com/wallacewindow/" target="_blank" rel="noopener noreferrer" aria-label="SAUCE Window Cleaning on Instagram, @wallacewindow">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
@@ -987,19 +963,11 @@ footer { background: var(--navy); }
       <a href="https://g.page/r/CWcIIirJ8A5tEBM/review" target="_blank" rel="noopener noreferrer">Google Reviews</a>
       <a href="https://www.instagram.com/wallacewindow/" target="_blank" rel="noopener noreferrer">Instagram</a>
     </nav>
-    <div class="footer-copy">&copy; 2026 SAUCE Window Cleaning (formerly Wallace Window Washing) &middot; Elko, NV &middot; Utah County &amp; Park City, UT</div>
+    <div class="footer-copy">&copy; 2026 SAUCE Window Cleaning (formerly Wallace Window Washing). Elko, NV and Utah County &amp; Park City, UT.</div>
   </div>
 </footer>
 
 <script>
-  // Page fade-in
-  document.addEventListener('DOMContentLoaded', () => { document.body.style.opacity = '1'; });
-
-  // Scroll reveals
-  const ro = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); ro.unobserve(e.target); } });
-  }, { threshold: 0.10, rootMargin: '0px 0px -36px 0px' });
-  document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
 
   // Custom cursor
   const cur = document.getElementById('cur');
