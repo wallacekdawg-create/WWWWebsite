@@ -506,8 +506,15 @@
   </div>
   <canvas id="sq-canvas" aria-hidden="true"></canvas>
   <div class="hero-inner">
-    <p class="hero-eyebrow reveal">Elko, NV · Utah County &amp; Park City, UT · Insured</p>
-    <h1 class="reveal" style="transition-delay:.12s">Nevada &amp; Utah's <em>Window</em> Washing Company.</h1>
+    <p class="hero-eyebrow reveal" id="hero-eyebrow">Elko, NV · Utah County &amp; Park City, UT · Insured</p>
+    <h1 class="reveal" style="transition-delay:.12s" id="hero-h1">Nevada &amp; Utah's <em>Window</em> Washing Company.</h1>
+    <script>
+      /* Visitor's device is on Utah's time zone: speak to Utah, not a specific city. No location lookup. */
+      try { if (Intl.DateTimeFormat().resolvedOptions().timeZone === 'America/Denver') {
+        document.getElementById('hero-h1').innerHTML = "Utah's <em>Window</em> Washing Company.";
+        document.getElementById('hero-eyebrow').textContent = 'Utah County · Park City · Sundance · Insured';
+      } } catch (e) {}
+    </script>
     <p class="hero-sub reveal" style="transition-delay:.24s">Crystal-clear windows for your home or business. Three simple packages, backed by a 2-day rain guarantee. Now booking in Elko and Utah.</p>
     <div class="hero-actions reveal" style="transition-delay:.36s">
       <a href="#pricing" class="btn btn-sand" style="font-size:18px;padding:20px 48px">See Packages &amp; Book</a>
@@ -633,8 +640,9 @@
       <div class="area reveal" style="transition-delay:.08s">
         <div class="area-state">Utah · Now Booking</div>
         <h3>Utah County &amp; Park City</h3>
-        <p>Provo, Orem, Lehi, Saratoga Springs, Highland, Alpine, Cedar Hills, Mapleton, and Park City. Same owner, same packages, same guarantee.</p>
-        <a href="/provo/" class="area-link">Provo window cleaning &rarr;</a>
+        <p>Provo, Orem, Lindon, Lehi, Highland, Alpine, Saratoga Springs, Cedar Hills, Mapleton, Sundance, and Park City. Same owner, same packages, same guarantee.</p>
+        <a href="/utah/" class="area-link">Utah window cleaning &rarr;</a>
+        <p style="margin-top:10px"><a href="/provo/" class="area-link" style="display:inline">Provo</a> &middot; <a href="/lindon/" class="area-link" style="display:inline">Lindon</a> &middot; <a href="/lehi/" class="area-link" style="display:inline">Lehi</a> &middot; <a href="/highland/" class="area-link" style="display:inline">Highland</a> &middot; <a href="/alpine/" class="area-link" style="display:inline">Alpine</a> &middot; <a href="/sundance/" class="area-link" style="display:inline">Sundance</a></p>
       </div>
     </div>
   </div>
@@ -877,7 +885,13 @@
     </div>
     <nav class="footer-links" aria-label="Footer navigation">
       <a href="/elko/">Elko, NV</a>
+      <a href="/utah/">Utah</a>
       <a href="/provo/">Provo, UT</a>
+      <a href="/lindon/">Lindon, UT</a>
+      <a href="/lehi/">Lehi, UT</a>
+      <a href="/highland/">Highland, UT</a>
+      <a href="/alpine/">Alpine, UT</a>
+      <a href="/sundance/">Sundance, UT</a>
       <a href="/blog/">Blog</a>
       <a href="#faq">FAQ</a>
       <a href="/terms/">Terms</a>
